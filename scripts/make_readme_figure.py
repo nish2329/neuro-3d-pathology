@@ -27,19 +27,20 @@ def main() -> None:
     ranked = pd.read_csv(repo_path(cfg["paths"]["results"], "part1",
                                    "ranked_regions_by_line.csv"))
 
-    fig = plt.figure(figsize=(13, 4.3))
-    gs = fig.add_gridspec(1, 3, width_ratios=[1, 1, 1.25], wspace=0.25)
-    ax = fig.add_subplot(gs[0])
+    fig = plt.figure(figsize=(15, 4.6))
+    gs_img = fig.add_gridspec(1, 2, left=0.0, right=0.47, wspace=0.08)
+    gs_bar = fig.add_gridspec(1, 1, left=0.68, right=1.0)
+    ax = fig.add_subplot(gs_img[0])
     lo, hi = np.percentile(img[z], [1, 99.8])
     ax.imshow(img[z], cmap="gray", vmin=lo, vmax=hi)
     ax.set_title(f"a  Raw light-sheet crop ({test}, z={z})\nCLARITY-cleared, mesoSPIM",
                  loc="left", fontsize=9)
     ax.set_axis_off()
-    ax = fig.add_subplot(gs[1])
+    ax = fig.add_subplot(gs_img[1])
     F.overlay(ax, img[z], [(v.labels[z], "#00b894"), (pred[z], F.METHOD_COLOR["stardist"])],
               "b  Held-out segmentation: aqua = ground truth,\nblue = StarDist-3D")
 
-    ax = fig.add_subplot(gs[2])
+    ax = fig.add_subplot(gs_bar[0])
     g = ranked[(ranked.line == "APP/PS1") & (ranked["rank"] <= 10)].sort_values("rank",
                                                                                ascending=False)
     y = np.arange(len(g))
@@ -54,9 +55,9 @@ def main() -> None:
     ax.set_yticks(y, g.region_name.str.slice(0, 34))
     ax.tick_params(axis="y", labelsize=8)
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("Interior plaque volume fraction (%)  [bar = mean, whisker = min–max]")
+    ax.set_xlabel("Interior plaque volume fraction (%)\nbar = mean, whisker = min–max")
     n = int(g.n_brains.max())
-    ax.set_title(f"c  Highest-burden regions, APP/PS1 (n={n}, Allen STP detections)",
+    ax.set_title(f"c  Highest-burden regions, APP/PS1\n(n={n} brains, Allen STP detections)",
                  loc="left", fontsize=9)
     out = repo_path(cfg["paths"]["figures"], "readme_panel.png")
     fig.savefig(out)
