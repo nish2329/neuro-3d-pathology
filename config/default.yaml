@@ -62,7 +62,16 @@ allen:
   grid_files_10: [plaque/projection_density_10.nrrd]
   atlas: allen_mouse_25um
   min_valid_fraction: 0.5             # data_mask threshold for a voxel to count as imaged
-  min_region_volume_mm3: 0.1          # skip tiny regions when ranking
-  count_threshold: 0.0                # 10 um voxels with density > this form plaque objects
+  min_region_volume_mm3: 0.1          # min INTERIOR volume for a region to be ranked
+  # Edge exclusion: tissue within this many 25 um voxels of the brain surface or a
+  # ventricle is excluded from the primary ("interior") metric, because automated
+  # detection gives false positives at bright tissue edges. 2 voxels = 50 um.
+  edge_width_vox: 2
+  consistency_max_ratio: 5.0          # rank a region only if max/min across brains <= this
+  # Approximate counts: 26-connected components of 10 um voxels with density > threshold
+  # (0.5 = voxel mostly covered by detected plaque); sensitivity thresholds reported too.
+  count_threshold: 0.5
+  count_sensitivity: [0.25, 0.75]
   count_min_voxels: 1
+  large_component_vox: 1000           # QC: 10 um objects above this (1e-3 mm3) are suspicious
   rank_level_structures: summary      # rank over a curated, non-overlapping set

@@ -1,0 +1,317 @@
+id,acronym,name,graph_order,structure_id_path
+184,FRP,"Frontal pole, cerebral cortex",6,/997/8/567/688/695/315/184/
+985,MOp,Primary motor area,18,/997/8/567/688/695/315/500/985/
+993,MOs,Secondary motor area,24,/997/8/567/688/695/315/500/993/
+353,SSp-n,"Primary somatosensory area, nose",44,/997/8/567/688/695/315/453/322/353/
+329,SSp-bfd,"Primary somatosensory area, barrel field",51,/997/8/567/688/695/315/453/322/329/
+337,SSp-ll,"Primary somatosensory area, lower limb",65,/997/8/567/688/695/315/453/322/337/
+345,SSp-m,"Primary somatosensory area, mouth",72,/997/8/567/688/695/315/453/322/345/
+369,SSp-ul,"Primary somatosensory area, upper limb",79,/997/8/567/688/695/315/453/322/369/
+361,SSp-tr,"Primary somatosensory area, trunk",86,/997/8/567/688/695/315/453/322/361/
+182305689,SSp-un,"Primary somatosensory area, unassigned",93,/997/8/567/688/695/315/453/322/182305689/
+378,SSs,Supplemental somatosensory area,100,/997/8/567/688/695/315/453/378/
+1057,GU,Gustatory areas,107,/997/8/567/688/695/315/1057/
+677,VISC,Visceral area,114,/997/8/567/688/695/315/677/
+1011,AUDd,Dorsal auditory area,122,/997/8/567/688/695/315/247/1011/
+1002,AUDp,Primary auditory area,136,/997/8/567/688/695/315/247/1002/
+1027,AUDpo,Posterior auditory area,143,/997/8/567/688/695/315/247/1027/
+1018,AUDv,Ventral auditory area,150,/997/8/567/688/695/315/247/1018/
+402,VISal,Anterolateral visual area,164,/997/8/567/688/695/315/669/402/
+394,VISam,Anteromedial visual area,171,/997/8/567/688/695/315/669/394/
+409,VISl,Lateral visual area,178,/997/8/567/688/695/315/669/409/
+385,VISp,Primary visual area,185,/997/8/567/688/695/315/669/385/
+425,VISpl,Posterolateral visual area,192,/997/8/567/688/695/315/669/425/
+533,VISpm,posteromedial visual area,199,/997/8/567/688/695/315/669/533/
+312782574,VISli,Laterointermediate area,206,/997/8/567/688/695/315/669/312782574/
+312782628,VISpor,Postrhinal area,213,/997/8/567/688/695/315/669/312782628/
+39,ACAd,"Anterior cingulate area, dorsal part",226,/997/8/567/688/695/315/31/39/
+48,ACAv,"Anterior cingulate area, ventral part",232,/997/8/567/688/695/315/31/48/
+972,PL,Prelimbic area,238,/997/8/567/688/695/315/972/
+44,ILA,Infralimbic area,245,/997/8/567/688/695/315/44/
+723,ORBl,"Orbital area, lateral part",258,/997/8/567/688/695/315/714/723/
+731,ORBm,"Orbital area, medial part",264,/997/8/567/688/695/315/714/731/
+746,ORBvl,"Orbital area, ventrolateral part",272,/997/8/567/688/695/315/714/746/
+104,AId,"Agranular insular area, dorsal part",279,/997/8/567/688/695/315/95/104/
+111,AIp,"Agranular insular area, posterior part",285,/997/8/567/688/695/315/95/111/
+119,AIv,"Agranular insular area, ventral part",291,/997/8/567/688/695/315/95/119/
+894,RSPagl,"Retrosplenial area, lateral agranular part",298,/997/8/567/688/695/315/254/894/
+879,RSPd,"Retrosplenial area, dorsal part",325,/997/8/567/688/695/315/254/879/
+886,RSPv,"Retrosplenial area, ventral part",332,/997/8/567/688/695/315/254/886/
+312782546,VISa,Anterior area,346,/997/8/567/688/695/315/22/312782546/
+417,VISrl,Rostrolateral visual area,353,/997/8/567/688/695/315/22/417/
+541,TEa,Temporal association areas,360,/997/8/567/688/695/315/541/
+922,PERI,Perirhinal area,367,/997/8/567/688/695/315/922/
+895,ECT,Ectorhinal area,373,/997/8/567/688/695/315/895/
+507,MOB,Main olfactory bulb,380,/997/8/567/688/695/698/507/
+151,AOB,Accessory olfactory bulb,386,/997/8/567/688/695/698/151/
+159,AON,Anterior olfactory nucleus,390,/997/8/567/688/695/698/159/
+589,TT,Taenia tecta,398,/997/8/567/688/695/698/589/
+814,DP,Dorsal peduncular area,410,/997/8/567/688/695/698/814/
+961,PIR,Piriform area,416,/997/8/567/688/695/698/961/
+619,NLOT,Nucleus of the lateral olfactory tract,421,/997/8/567/688/695/698/619/
+639,COAa,"Cortical amygdalar area, anterior part",427,/997/8/567/688/695/698/631/639/
+647,COAp,"Cortical amygdalar area, posterior part",431,/997/8/567/688/695/698/631/647/
+788,PAA,Piriform-amygdalar area,444,/997/8/567/688/695/698/788/
+566,TR,Postpiriform transition area,449,/997/8/567/688/695/698/566/
+382,CA1,Field CA1,457,/997/8/567/688/695/1089/1080/375/382/
+423,CA2,Field CA2,462,/997/8/567/688/695/1089/1080/375/423/
+463,CA3,Field CA3,467,/997/8/567/688/695/1089/1080/375/463/
+726,DG,Dentate gyrus,473,/997/8/567/688/695/1089/1080/726/
+982,FC,Fasciola cinerea,490,/997/8/567/688/695/1089/1080/982/
+19,IG,Induseum griseum,491,/997/8/567/688/695/1089/1080/19/
+918,ENTl,"Entorhinal area, lateral part",494,/997/8/567/688/695/1089/822/909/918/
+926,ENTm,"Entorhinal area, medial part, dorsal zone",507,/997/8/567/688/695/1089/822/909/926/
+843,PAR,Parasubiculum,523,/997/8/567/688/695/1089/822/843/
+1037,POST,Postsubiculum,527,/997/8/567/688/695/1089/822/1037/
+1084,PRE,Presubiculum,531,/997/8/567/688/695/1089/822/1084/
+502,SUB,Subiculum,535,/997/8/567/688/695/1089/822/502/
+484682470,ProS,Prosubiculum,544,/997/8/567/688/695/1089/822/484682470/
+589508447,HATA,Hippocampo-amygdalar transition area,553,/997/8/567/688/695/1089/822/589508447/
+484682508,APr,Area prostriata,554,/997/8/567/688/695/1089/822/484682508/
+583,CLA,Claustrum,557,/997/8/567/688/703/583/
+952,EPd,"Endopiriform nucleus, dorsal part",559,/997/8/567/688/703/942/952/
+966,EPv,"Endopiriform nucleus, ventral part",560,/997/8/567/688/703/942/966/
+131,LA,Lateral amygdalar nucleus,561,/997/8/567/688/703/131/
+295,BLA,Basolateral amygdalar nucleus,562,/997/8/567/688/703/295/
+319,BMA,Basomedial amygdalar nucleus,566,/997/8/567/688/703/319/
+780,PA,Posterior amygdalar nucleus,569,/997/8/567/688/703/780/
+672,CP,Caudoputamen,573,/997/8/567/623/477/485/672/
+56,ACB,Nucleus accumbens,575,/997/8/567/623/477/493/56/
+998,FS,Fundus of striatum,576,/997/8/567/623/477/493/998/
+754,OT,Olfactory tubercle,577,/997/8/567/623/477/493/754/
+250,LSc,"Lateral septal nucleus, caudal (caudodorsal) part",587,/997/8/567/623/477/275/242/250/
+258,LSr,"Lateral septal nucleus, rostral (rostroventral) part",588,/997/8/567/623/477/275/242/258/
+266,LSv,"Lateral septal nucleus, ventral part",589,/997/8/567/623/477/275/242/266/
+310,SF,Septofimbrial nucleus,590,/997/8/567/623/477/275/310/
+333,SH,Septohippocampal nucleus,591,/997/8/567/623/477/275/333/
+23,AAA,Anterior amygdalar area,593,/997/8/567/623/477/278/23/
+292,BA,Bed nucleus of the accessory olfactory tract,594,/997/8/567/623/477/278/292/
+536,CEA,Central amygdalar nucleus,595,/997/8/567/623/477/278/536/
+1105,IA,Intercalated amygdalar nucleus,599,/997/8/567/623/477/278/1105/
+403,MEA,Medial amygdalar nucleus,600,/997/8/567/623/477/278/403/
+1022,GPe,"Globus pallidus, external segment",610,/997/8/567/623/803/818/1022/
+1031,GPi,"Globus pallidus, internal segment",611,/997/8/567/623/803/818/1031/
+342,SI,Substantia innominata,613,/997/8/567/623/803/835/342/
+298,MA,Magnocellular nucleus,614,/997/8/567/623/803/835/298/
+564,MS,Medial septal nucleus,617,/997/8/567/623/803/826/904/564/
+596,NDB,Diagonal band nucleus,618,/997/8/567/623/803/826/904/596/
+581,TRS,Triangular nucleus of septum,619,/997/8/567/623/803/826/581/
+351,BST,Bed nuclei of the stria terminalis,621,/997/8/567/623/803/809/351/
+287,BAC,Bed nucleus of the anterior commissure,638,/997/8/567/623/803/809/287/
+629,VAL,Ventral anterior-lateral complex of the thalamus,644,/997/8/343/1129/549/864/637/629/
+685,VM,Ventral medial nucleus of the thalamus,645,/997/8/343/1129/549/864/637/685/
+718,VPL,Ventral posterolateral nucleus of the thalamus,647,/997/8/343/1129/549/864/637/709/718/
+725,VPLpc,"Ventral posterolateral nucleus of the thalamus, parvicellular part",648,/997/8/343/1129/549/864/637/709/725/
+733,VPM,Ventral posteromedial nucleus of the thalamus,649,/997/8/343/1129/549/864/637/709/733/
+741,VPMpc,"Ventral posteromedial nucleus of the thalamus, parvicellular part",650,/997/8/343/1129/549/864/637/709/741/
+563807435,PoT,Posterior triangular thalamic nucleus,651,/997/8/343/1129/549/864/637/563807435/
+414,SPFm,"Subparafascicular nucleus, magnocellular part",653,/997/8/343/1129/549/864/406/414/
+422,SPFp,"Subparafascicular nucleus, parvicellular part",654,/997/8/343/1129/549/864/406/422/
+609,SPA,Subparafascicular area,655,/997/8/343/1129/549/864/609/
+1044,PP,Peripeduncular nucleus,656,/997/8/343/1129/549/864/1044/
+475,MG,Medial geniculate complex,658,/997/8/343/1129/549/864/1008/475/
+170,LGd,Dorsal part of the lateral geniculate complex,662,/997/8/343/1129/549/864/1008/170/
+218,LP,Lateral posterior nucleus of the thalamus,668,/997/8/343/1129/549/856/138/218/
+1020,PO,Posterior complex of the thalamus,669,/997/8/343/1129/549/856/138/1020/
+1029,POL,Posterior limiting nucleus of the thalamus,670,/997/8/343/1129/549/856/138/1029/
+325,SGN,Suprageniculate nucleus,671,/997/8/343/1129/549/856/138/325/
+255,AV,Anteroventral nucleus of thalamus,675,/997/8/343/1129/549/856/239/255/
+127,AM,Anteromedial nucleus,676,/997/8/343/1129/549/856/239/127/
+64,AD,Anterodorsal nucleus,679,/997/8/343/1129/549/856/239/64/
+1120,IAM,Interanteromedial nucleus of the thalamus,680,/997/8/343/1129/549/856/239/1120/
+1113,IAD,Interanterodorsal nucleus of the thalamus,681,/997/8/343/1129/549/856/239/1113/
+155,LD,Lateral dorsal nucleus of thalamus,682,/997/8/343/1129/549/856/239/155/
+59,IMD,Intermediodorsal nucleus of the thalamus,684,/997/8/343/1129/549/856/444/59/
+362,MD,Mediodorsal nucleus of thalamus,685,/997/8/343/1129/549/856/444/362/
+366,SMT,Submedial nucleus of the thalamus,689,/997/8/343/1129/549/856/444/366/
+1077,PR,Perireunensis nucleus,690,/997/8/343/1129/549/856/444/1077/
+149,PVT,Paraventricular nucleus of the thalamus,692,/997/8/343/1129/549/856/571/149/
+15,PT,Parataenial nucleus,693,/997/8/343/1129/549/856/571/15/
+181,RE,Nucleus of reuniens,694,/997/8/343/1129/549/856/571/181/
+560581559,Xi,Xiphoid thalamic nucleus,695,/997/8/343/1129/549/856/571/560581559/
+189,RH,Rhomboid nucleus,697,/997/8/343/1129/549/856/51/189/
+599,CM,Central medial nucleus of the thalamus,698,/997/8/343/1129/549/856/51/599/
+907,PCN,Paracentral nucleus,699,/997/8/343/1129/549/856/51/907/
+575,CL,Central lateral nucleus of the thalamus,700,/997/8/343/1129/549/856/51/575/
+930,PF,Parafascicular nucleus,701,/997/8/343/1129/549/856/51/930/
+560581563,PIL,Posterior intralaminar thalamic nucleus,702,/997/8/343/1129/549/856/51/560581563/
+262,RT,Reticular nucleus of the thalamus,703,/997/8/343/1129/549/856/262/
+27,IGL,Intergeniculate leaflet of the lateral geniculate complex,705,/997/8/343/1129/549/856/1014/27/
+563807439,IntG,Intermediate geniculate nucleus,706,/997/8/343/1129/549/856/1014/563807439/
+178,LGv,Ventral part of the lateral geniculate complex,707,/997/8/343/1129/549/856/1014/178/
+321,SubG,Subgeniculate nucleus,710,/997/8/343/1129/549/856/1014/321/
+483,MH,Medial habenula,712,/997/8/343/1129/549/856/958/483/
+186,LH,Lateral habenula,713,/997/8/343/1129/549/856/958/186/
+390,SO,Supraoptic nucleus,717,/997/8/343/1129/1097/157/390/
+332,ASO,Accessory supraoptic group,718,/997/8/343/1129/1097/157/332/
+38,PVH,Paraventricular hypothalamic nucleus,720,/997/8/343/1129/1097/157/38/
+30,PVa,"Periventricular hypothalamic nucleus, anterior part",731,/997/8/343/1129/1097/157/30/
+118,PVi,"Periventricular hypothalamic nucleus, intermediate part",732,/997/8/343/1129/1097/157/118/
+223,ARH,Arcuate hypothalamic nucleus,733,/997/8/343/1129/1097/157/223/
+72,ADP,Anterodorsal preoptic nucleus,735,/997/8/343/1129/1097/141/72/
+263,AVP,Anteroventral preoptic nucleus,737,/997/8/343/1129/1097/141/263/
+272,AVPV,Anteroventral periventricular nucleus,738,/997/8/343/1129/1097/141/272/
+830,DMH,Dorsomedial nucleus of the hypothalamus,739,/997/8/343/1129/1097/141/830/
+452,MEPO,Median preoptic nucleus,743,/997/8/343/1129/1097/141/452/
+523,MPO,Medial preoptic area,744,/997/8/343/1129/1097/141/523/
+763,OV,Vascular organ of the lamina terminalis,745,/997/8/343/1129/1097/141/763/
+914,PD,Posterodorsal preoptic nucleus,746,/997/8/343/1129/1097/141/914/
+1109,PS,Parastrial nucleus,747,/997/8/343/1129/1097/141/1109/
+126,PVp,"Periventricular hypothalamic nucleus, posterior part",749,/997/8/343/1129/1097/141/126/
+133,PVpo,"Periventricular hypothalamic nucleus, preoptic part",750,/997/8/343/1129/1097/141/133/
+347,SBPV,Subparaventricular zone,751,/997/8/343/1129/1097/141/347/
+286,SCH,Suprachiasmatic nucleus,752,/997/8/343/1129/1097/141/286/
+338,SFO,Subfornical organ,753,/997/8/343/1129/1097/141/338/
+576073699,VMPO,Ventromedial preoptic nucleus,754,/997/8/343/1129/1097/141/576073699/
+689,VLPO,Ventrolateral preoptic nucleus,755,/997/8/343/1129/1097/141/689/
+88,AHN,Anterior hypothalamic nucleus,757,/997/8/343/1129/1097/467/88/
+210,LM,Lateral mammillary nucleus,763,/997/8/343/1129/1097/467/331/210/
+491,MM,Medial mammillary nucleus,764,/997/8/343/1129/1097/467/331/491/
+525,SUM,Supramammillary nucleus,770,/997/8/343/1129/1097/467/331/525/
+1126,TMd,"Tuberomammillary nucleus, dorsal part",774,/997/8/343/1129/1097/467/331/557/1126/
+1,TMv,"Tuberomammillary nucleus, ventral part",775,/997/8/343/1129/1097/467/331/557/1/
+515,MPN,Medial preoptic nucleus,776,/997/8/343/1129/1097/467/515/
+980,PMd,Dorsal premammillary nucleus,780,/997/8/343/1129/1097/467/980/
+1004,PMv,Ventral premammillary nucleus,781,/997/8/343/1129/1097/467/1004/
+63,PVHd,"Paraventricular hypothalamic nucleus, descending division",782,/997/8/343/1129/1097/467/63/
+693,VMH,Ventromedial hypothalamic nucleus,787,/997/8/343/1129/1097/467/693/
+946,PH,Posterior hypothalamic nucleus,792,/997/8/343/1129/1097/467/946/
+194,LHA,Lateral hypothalamic area,794,/997/8/343/1129/1097/290/194/
+226,LPO,Lateral preoptic area,795,/997/8/343/1129/1097/290/226/
+356,PST,Preparasubthalamic nucleus,796,/997/8/343/1129/1097/290/356/
+364,PSTN,Parasubthalamic nucleus,797,/997/8/343/1129/1097/290/364/
+576073704,PeF,Perifornical nucleus,798,/997/8/343/1129/1097/290/576073704/
+173,RCH,Retrochiasmatic area,799,/997/8/343/1129/1097/290/173/
+470,STN,Subthalamic nucleus,800,/997/8/343/1129/1097/290/470/
+614,TU,Tuberal nucleus,801,/997/8/343/1129/1097/290/614/
+797,ZI,Zona incerta,802,/997/8/343/1129/1097/290/797/
+10671,ME,Median eminence,805,/997/8/343/1129/1097/10671/
+302,SCs,"Superior colliculus, sensory related",808,/997/8/343/313/339/302/
+4,IC,Inferior colliculus,812,/997/8/343/313/339/4/
+580,NB,Nucleus of the brachium of the inferior colliculus,816,/997/8/343/313/339/580/
+271,SAG,Nucleus sagulum,817,/997/8/343/313/339/271/
+874,PBG,Parabigeminal nucleus,818,/997/8/343/313/339/874/
+460,MEV,Midbrain trigeminal nucleus,819,/997/8/343/313/339/460/
+599626923,SCO,Subcommissural organ,820,/997/8/343/313/339/599626923/
+381,SNr,"Substantia nigra, reticular part",822,/997/8/343/313/323/381/
+749,VTA,Ventral tegmental area,823,/997/8/343/313/323/749/
+607344830,PN,Paranigral nucleus,824,/997/8/343/313/323/607344830/
+246,RR,"Midbrain reticular nucleus, retrorubral area",825,/997/8/343/313/323/246/
+128,MRN,Midbrain reticular nucleus,826,/997/8/343/313/323/128/
+294,SCm,"Superior colliculus, motor related",830,/997/8/343/313/323/294/
+795,PAG,Periaqueductal gray,838,/997/8/343/313/323/795/
+215,APN,Anterior pretectal nucleus,844,/997/8/343/313/323/1100/215/
+531,MPT,Medial pretectal area,845,/997/8/343/313/323/1100/531/
+628,NOT,Nucleus of the optic tract,846,/997/8/343/313/323/1100/628/
+634,NPC,Nucleus of the posterior commissure,847,/997/8/343/313/323/1100/634/
+706,OP,Olivary pretectal nucleus,848,/997/8/343/313/323/1100/706/
+1061,PPT,Posterior pretectal nucleus,849,/997/8/343/313/323/1100/1061/
+616,CUN,Cuneiform nucleus,852,/997/8/343/313/323/616/
+214,RN,Red nucleus,853,/997/8/343/313/323/214/
+35,III,Oculomotor nucleus,854,/997/8/343/313/323/35/
+549009211,MA3,Medial accesory oculomotor nucleus,855,/997/8/343/313/323/549009211/
+975,EW,Edinger-Westphal nucleus,856,/997/8/343/313/323/975/
+115,IV,Trochlear nucleus,857,/997/8/343/313/323/115/
+606826663,Pa4,Paratrochlear nucleus,858,/997/8/343/313/323/606826663/
+757,VTN,Ventral tegmental nucleus,859,/997/8/343/313/323/757/
+231,AT,Anterior tegmental nucleus,860,/997/8/343/313/323/231/
+66,LT,Lateral terminal nucleus of the accessory optic tract,861,/997/8/343/313/323/66/
+75,DT,Dorsal terminal nucleus of the accessory optic tract,862,/997/8/343/313/323/75/
+58,MT,Medial terminal nucleus of the accessory optic tract,863,/997/8/343/313/323/58/
+374,SNc,"Substantia nigra, compact part",866,/997/8/343/313/348/374/
+1052,PPN,Pedunculopontine nucleus,867,/997/8/343/313/348/1052/
+12,IF,Interfascicular nucleus raphe,869,/997/8/343/313/348/165/12/
+100,IPN,Interpeduncular nucleus,870,/997/8/343/313/348/165/100/
+197,RL,Rostral linear nucleus raphe,879,/997/8/343/313/348/165/197/
+591,CLI,Central linear nucleus raphe,880,/997/8/343/313/348/165/591/
+872,DR,Dorsal nucleus raphe,881,/997/8/343/313/348/165/872/
+612,NLL,Nucleus of the lateral lemniscus,885,/997/8/343/1065/771/1132/612/
+7,PSV,Principal sensory nucleus of the trigeminal,889,/997/8/343/1065/771/1132/7/
+867,PB,Parabrachial nucleus,890,/997/8/343/1065/771/1132/867/
+398,SOC,Superior olivary complex,902,/997/8/343/1065/771/1132/398/
+280,B,Barrington's nucleus,907,/997/8/343/1065/771/987/280/
+880,DTN,Dorsal tegmental nucleus,908,/997/8/343/1065/771/987/880/
+599626927,PDTg,Posterodorsal tegmental nucleus,910,/997/8/343/1065/771/987/599626927/
+898,PCG,Pontine central gray,911,/997/8/343/1065/771/987/898/
+931,PG,Pontine gray,912,/997/8/343/1065/771/987/931/
+1093,PRNc,"Pontine reticular nucleus, caudal part",913,/997/8/343/1065/771/987/1093/
+318,SG,Supragenual nucleus,915,/997/8/343/1065/771/987/318/
+534,SUT,Supratrigeminal nucleus,917,/997/8/343/1065/771/987/534/
+574,TRN,Tegmental reticular nucleus,918,/997/8/343/1065/771/987/574/
+621,V,Motor nucleus of trigeminal,919,/997/8/343/1065/771/987/621/
+549009215,P5,Peritrigeminal zone,920,/997/8/343/1065/771/987/549009215/
+549009219,Acs5,Accessory trigeminal nucleus,921,/997/8/343/1065/771/987/549009219/
+549009223,PC5,Parvicellular motor 5 nucleus,922,/997/8/343/1065/771/987/549009223/
+549009227,I5,Intertrigeminal nucleus,923,/997/8/343/1065/771/987/549009227/
+679,CS,Superior central nucleus raphe,925,/997/8/343/1065/771/1117/679/
+147,LC,Locus ceruleus,928,/997/8/343/1065/771/1117/147/
+162,LDT,Laterodorsal tegmental nucleus,929,/997/8/343/1065/771/1117/162/
+604,NI,Nucleus incertus,930,/997/8/343/1065/771/1117/604/
+146,PRNr,Pontine reticular nucleus,931,/997/8/343/1065/771/1117/146/
+238,RPO,Nucleus raphe pontis,932,/997/8/343/1065/771/1117/238/
+350,SLC,Subceruleus nucleus,933,/997/8/343/1065/771/1117/350/
+358,SLD,Sublaterodorsal nucleus,934,/997/8/343/1065/771/1117/358/
+207,AP,Area postrema,937,/997/8/343/1065/354/386/207/
+96,DCO,Dorsal cochlear nucleus,941,/997/8/343/1065/354/386/607/96/
+101,VCO,Ventral cochlear nucleus,942,/997/8/343/1065/354/386/607/101/
+711,CU,Cuneate nucleus,944,/997/8/343/1065/354/386/720/711/
+1039,GR,Gracile nucleus,945,/997/8/343/1065/354/386/720/1039/
+903,ECU,External cuneate nucleus,946,/997/8/343/1065/354/386/903/
+642,NTB,Nucleus of the trapezoid body,947,/997/8/343/1065/354/386/642/
+651,NTS,Nucleus of the solitary tract,948,/997/8/343/1065/354/386/651/
+429,SPVC,"Spinal nucleus of the trigeminal, caudal part",954,/997/8/343/1065/354/386/429/
+437,SPVI,"Spinal nucleus of the trigeminal, interpolar part",955,/997/8/343/1065/354/386/437/
+445,SPVO,"Spinal nucleus of the trigeminal, oral part",956,/997/8/343/1065/354/386/445/
+589508451,Pa5,Paratrigeminal nucleus,962,/997/8/343/1065/354/386/589508451/
+653,VI,Abducens nucleus,965,/997/8/343/1065/354/370/653/
+661,VII,Facial motor nucleus,967,/997/8/343/1065/354/370/661/
+576,ACVII,Accessory facial motor nucleus,968,/997/8/343/1065/354/370/576/
+135,AMB,Nucleus ambiguus,970,/997/8/343/1065/354/370/135/
+839,DMX,Dorsal motor nucleus of the vagus nerve,973,/997/8/343/1065/354/370/839/
+1048,GRN,Gigantocellular reticular nucleus,975,/997/8/343/1065/354/370/1048/
+372,ICB,Infracerebellar nucleus,976,/997/8/343/1065/354/370/372/
+83,IO,Inferior olivary complex,977,/997/8/343/1065/354/370/83/
+136,IRN,Intermediate reticular nucleus,978,/997/8/343/1065/354/370/136/
+106,ISN,Inferior salivatory nucleus,979,/997/8/343/1065/354/370/106/
+203,LIN,Linear nucleus of the medulla,980,/997/8/343/1065/354/370/203/
+235,LRN,Lateral reticular nucleus,981,/997/8/343/1065/354/370/235/
+307,MARN,Magnocellular reticular nucleus,984,/997/8/343/1065/354/370/307/
+395,MDRN,Medullary reticular nucleus,985,/997/8/343/1065/354/370/395/
+1098,MDRNd,"Medullary reticular nucleus, dorsal part",986,/997/8/343/1065/354/370/395/1098/
+1107,MDRNv,"Medullary reticular nucleus, ventral part",987,/997/8/343/1065/354/370/395/1107/
+852,PARN,Parvicellular reticular nucleus,988,/997/8/343/1065/354/370/852/
+859,PAS,Parasolitary nucleus,989,/997/8/343/1065/354/370/859/
+970,PGRNd,"Paragigantocellular reticular nucleus, dorsal part",991,/997/8/343/1065/354/370/938/970/
+978,PGRNl,"Paragigantocellular reticular nucleus, lateral part",992,/997/8/343/1065/354/370/938/978/
+177,NR,Nucleus of Roller,995,/997/8/343/1065/354/370/154/177/
+169,PRP,Nucleus prepositus,996,/997/8/343/1065/354/370/154/169/
+1069,PPY,Parapyramidal nucleus,998,/997/8/343/1065/354/370/1069/
+209,LAV,Lateral vestibular nucleus,1002,/997/8/343/1065/354/370/701/209/
+202,MV,Medial vestibular nucleus,1003,/997/8/343/1065/354/370/701/202/
+225,SPIV,Spinal vestibular nucleus,1004,/997/8/343/1065/354/370/701/225/
+217,SUV,Superior vestibular nucleus,1005,/997/8/343/1065/354/370/701/217/
+765,x,Nucleus x,1006,/997/8/343/1065/354/370/765/
+773,XII,Hypoglossal nucleus,1007,/997/8/343/1065/354/370/773/
+781,y,Nucleus y,1008,/997/8/343/1065/354/370/781/
+206,RM,Nucleus raphe magnus,1011,/997/8/343/1065/354/379/206/
+230,RPA,Nucleus raphe pallidus,1012,/997/8/343/1065/354/379/230/
+222,RO,Nucleus raphe obscurus,1013,/997/8/343/1065/354/379/222/
+912,LING,Lingula (I),1020,/997/8/512/528/645/912/
+920,CENT,Central lobule,1024,/997/8/512/528/645/920/
+928,CUL,Culmen,1033,/997/8/512/528/645/928/
+936,DEC,Declive (VI),1046,/997/8/512/528/645/936/
+944,FOTU,Folium-tuber vermis (VII),1050,/997/8/512/528/645/944/
+951,PYR,Pyramus (VIII),1054,/997/8/512/528/645/951/
+957,UVU,Uvula (IX),1058,/997/8/512/528/645/957/
+968,NOD,Nodulus (X),1062,/997/8/512/528/645/968/
+1007,SIM,Simple lobule,1067,/997/8/512/528/1073/1007/
+1017,AN,Ansiform lobule,1071,/997/8/512/528/1073/1017/
+1025,PRM,Paramedian lobule,1080,/997/8/512/528/1073/1025/
+1033,COPY,Copula pyramidis,1084,/997/8/512/528/1073/1033/
+1041,PFL,Paraflocculus,1088,/997/8/512/528/1073/1041/
+1049,FL,Flocculus,1092,/997/8/512/528/1073/1049/
+989,FN,Fastigial nucleus,1097,/997/8/512/519/989/
+91,IP,Interposed nucleus,1098,/997/8/512/519/91/
+846,DN,Dentate nucleus,1099,/997/8/512/519/846/
+589508455,VeCB,Vestibulocerebellar nucleus,1100,/997/8/512/519/589508455/
+1009,fiber tracts,fiber tracts,1101,/997/1009/
