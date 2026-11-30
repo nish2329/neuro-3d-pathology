@@ -75,3 +75,19 @@ allen:
   count_min_voxels: 1
   large_component_vox: 1000           # QC: 10 um objects above this (1e-3 mm3) are suspicious
   rank_level_structures: summary      # rank over a curated, non-overlapping set
+
+# Own plaque detection on raw STP sections vs Allen's per-section detections (reference)
+plaque2d:
+  sections:            # image_series_id: [manifest well-known-file id of raw jp2, plaque mask jp2]
+    505271446: {raw: 1084477906, mask: 1084477907, line: APP/PS1, section: "0500336494-0071"}
+    1039927088: {raw: 1084638678, mask: 1084638679, line: hAPP-J20, section: "0539047124-0071"}
+    657043416: {raw: 1084625654, mask: 1084625655, line: Tg2576, section: "0500373101-0071"}
+  raw_sizes_bytes: {505271446: 474091870, 1039927088: 463372234, 657043416: 464412938}
+  step: 4                     # decode every 4th pixel: 0.35 um -> 1.4 um/px
+  pixel_um: 1.4
+  edge_um: 50                 # exclude tissue within 50 um of the section edge (both sides)
+  bg_sigma_um: 50
+  z_thresh: 6.0               # fixed a priori; sensitivity at z_sensitivity reported, not selected
+  z_sensitivity: [4.0, 8.0]
+  min_area_um2: 20
+  iou_thresholds: [0.1, 0.3, 0.5]
