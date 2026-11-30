@@ -25,6 +25,7 @@ def setup_logging(level: int = logging.INFO) -> logging.Logger:
         level=level,
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
         datefmt="%H:%M:%S",
+        force=True,  # TensorFlow may install a root handler first
     )
     return log
 
