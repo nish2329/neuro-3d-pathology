@@ -7,7 +7,7 @@ XVFB := $(shell command -v xvfb-run >/dev/null && echo "xvfb-run -a -s '-screen 
 install:            ## create .venv from the lockfile
 	uv sync --group dev
 
-demo: install       ## small end-to-end demo (~10 min): downloads 30 MB + 4 brains x 25 um grids
+demo: install       ## small end-to-end demo (~13 min on 4 CPU cores): downloads 30 MB + 4 brains x 25 um grids
 	$(PY) scripts/run_part2.py --quick
 	$(PY) scripts/run_part1.py --demo
 	@echo "Demo outputs in results/demo/ (NOT the reported results)"
