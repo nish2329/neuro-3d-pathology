@@ -170,8 +170,9 @@ tables, figures), `notebooks/`, `docs/`.
 - Methoxy-X04 underestimates plaque load relative to antibody labelling (reported by
   Whitesell et al.), and may also bind fibrillar tau in the APP/PS1×rTg4510 cross.
 - Every Allen brain also carries an AAV tracer injection at a different site.
-- The StarDist model is small (CPU budget) and trained on ~1,700 cells per fold; it is
-  not tuned beyond the fixed protocol in `METHODS.md`.
+- The StarDist model is small (CPU budget). Each fold's four training volumes hold
+  1,451–1,739 annotated cells, of which the last 15 % of Z slices are held out for
+  validation; it is not tuned beyond the fixed protocol in `METHODS.md`.
 
 ## A note on tissue clearing
 
