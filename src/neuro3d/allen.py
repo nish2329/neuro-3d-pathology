@@ -27,10 +27,15 @@ CHECKSUMS = "config/allen_checksums.json"
 # Downloads
 # ---------------------------------------------------------------------------
 def subset(cfg: dict) -> pd.DataFrame:
-    """The approved brain subset (one row per image series)."""
+    """The approved brain subset (one row per image series).
+
+    ``cfg["allen"]["max_brains_per_line"]`` (optional) limits it, e.g. for the demo.
+    """
     df = pd.read_csv(repo_path(cfg["allen"]["subset_csv"]))
-    return df.rename(columns={"Mouse line": "line", "isid": "image_series_id",
-                              "Age at inj": "age_days"})
+    df = df.rename(columns={"Mouse line": "line", "isid": "image_series_id",
+                            "Age at inj": "age_days"})
+    k = cfg["allen"].get("max_brains_per_line")
+    return df.groupby("line", sort=False).head(k) if k else df
 
 
 def grid_url(cfg: dict, isid: int, rel: str) -> str:
@@ -330,10 +335,10 @@ def by_line(df: pd.DataFrame) -> pd.DataFrame:
     return agg.reset_index()
 
 
-def run(cfg: dict, with_counts: bool = True) -> dict[str, pd.DataFrame]:
-    """Full Part 1: download subset, quantify every brain, write tidy CSVs to results/part1."""
+def run(cfg: dict, with_counts: bool = True, tag: str = "part1") -> dict[str, pd.DataFrame]:
+    """Full Part 1: download subset, quantify every brain, write tidy CSVs to results/<tag>."""
     fetch(cfg, include_10um=with_counts)
-    out = repo_path(cfg["paths"]["results"], "part1")
+    out = repo_path(cfg["paths"]["results"], tag)
     out.mkdir(parents=True, exist_ok=True)
     atlas = load_atlas(cfg)
     ann, ids = compact_annotation(atlas)
