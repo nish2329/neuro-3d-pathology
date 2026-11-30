@@ -25,7 +25,7 @@ Accessed: 2026-11-30.
 | Data Manifest ADDENDUM (csv, 27,315 rows; S3 grid files) | https://allen-mesoscale-connectivity.s3.us-west-2.amazonaws.com/mouse_ad_connectivity/s3_file_manifest.csv | `00c50f2d6b25f8c2bd16686fa650d880659ecae997695d464c80a151aa22e726` |
 | Data Summary (xlsx) | https://cdn.prod.website-files.com/689cfbd308fa7373b604d290/68efceef3dd147bad08540c0_dataset_summary.xlsx | `a395329c4d5ef82209a97ebe3eb227541bb669f5cf2a6010db2c41d94dc27573` |
 | Experiment Details (xlsx, 610 rows × 59 cols) | https://cdn.prod.website-files.com/689cfbd308fa7373b604d290/68efceef8dba9536e38ef595_experiment_details.xlsx | `3ab7002f77aff4fd11ffc3447ea2114c12c929a9e1cc60b9cab1354daa3f2106` |
-| Per-brain plaque grids (NRRD) | `https://allen-mesoscale-connectivity.s3.us-west-2.amazonaws.com/mouse_ad_connectivity/image_series_<id>/grid/plaque/{projection_density,data_mask}_25.nrrd` | sizes listed in `config/allen_subset_files_proposed.csv`; S3 publishes no checksums, so SHA-256 is recorded at first download |
+| Per-brain plaque grids (NRRD) | `https://allen-mesoscale-connectivity.s3.us-west-2.amazonaws.com/mouse_ad_connectivity/image_series_<id>/grid/plaque/{projection_density,data_mask}_25.nrrd` | sizes listed in `config/allen_subset_files.csv`; S3 publishes no checksums, so SHA-256 is recorded at first download |
 
 ### Required citations
 

@@ -1,0 +1,68 @@
+# Default configuration for the neuro3d pipeline.
+# All paths are relative to the repository root.
+
+seed: 0
+
+paths:
+  data: data
+  results: results
+  figures: results/figures
+
+# ---------------------------------------------------------------------------
+# Part 2: cleared-tissue 3D cell segmentation (Zenodo 11095111, CellSeg3D)
+# ---------------------------------------------------------------------------
+zenodo:
+  record: 11095111
+  url: https://zenodo.org/api/records/11095111/files/DATASET_WITH_GT.zip/content
+  md5: fbcaf6d4e65b99eac7caa082f6798542
+  # Axis order of the TIFFs is (Z, Y, X). Voxel size is NOT stored in the files;
+  # it is inferred from the upstream IDR record idr0066 (ExpC_TPH2_whole_brain).
+  voxel_size_um: [5.0, 10.52, 10.52]
+  volumes: [c1, c2, c3, c4, c5]      # somatosensory cortex, artifact-free
+  stress_test_volume: visual          # visual cortex, contains artifacts
+
+qc:
+  background_sigma_um: 100.0          # Gaussian sigma for flat-field / background estimate
+  destripe: true                      # remove stripes that run along axis 0 (seen in ZX views)
+  destripe_sigma_px: 15
+
+baseline:
+  # LoG seeds + marker-controlled watershed inside an intensity foreground mask.
+  # Parameters are grid-searched per fold on that fold's training volumes only
+  # (grid defined in neuro3d.baseline.param_grid).
+  tuning_objective: mean F1 over evaluation.iou_thresholds
+
+stardist:
+  n_rays: 64
+  unet_n_filter_base: 16
+  unet_n_depth: 2
+  grid: [1, 1, 1]
+  patch_size: [48, 64, 64]            # (Z, Y, X) in upsampled voxels
+  upsample_xy: 2                      # XY upsampling so cells are ~7 px wide
+  epochs: 40
+  steps_per_epoch: 25
+  train_batch_size: 4
+  val_fraction: 0.15
+
+evaluation:
+  iou_thresholds: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  headline_iou: 0.5
+  # Visual-volume artifact crop: smoothed intensity / volume median above this
+  # ratio marks bright haze; objects >50% inside are dropped from GT and predictions.
+  # Image-only rule; 1.5 flags nothing in c1-c5 (max ratio there: 1.43).
+  artifact_ratio: 1.5
+
+# ---------------------------------------------------------------------------
+# Part 1: Allen plaque burden by region (STP, non-cleared tissue)
+# ---------------------------------------------------------------------------
+allen:
+  subset_csv: config/allen_subset.csv
+  s3_base: https://allen-mesoscale-connectivity.s3.us-west-2.amazonaws.com/mouse_ad_connectivity
+  grid_files_25: [plaque/projection_density_25.nrrd, plaque/data_mask_25.nrrd]
+  grid_files_10: [plaque/projection_density_10.nrrd]
+  atlas: allen_mouse_25um
+  min_valid_fraction: 0.5             # data_mask threshold for a voxel to count as imaged
+  min_region_volume_mm3: 0.1          # skip tiny regions when ranking
+  count_threshold: 0.0                # 10 um voxels with density > this form plaque objects
+  count_min_voxels: 1
+  rank_level_structures: summary      # rank over a curated, non-overlapping set

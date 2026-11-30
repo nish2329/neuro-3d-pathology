@@ -68,7 +68,7 @@ Inclusion rules: female, age group 12–15 mo, plaque QC = Pass, plain transgeni
 | Tg2576 | 613914647, 614434909, 657043416 | 369, 369, 369 | ORBm, ORBm, ACA |
 | APP/PS1 × rTg4510 | 864038682, 701806685 | 365, 355 | ENTm, RSPv |
 
-- Files per brain: `plaque/projection_density_25.nrrd` and `plaque/data_mask_25.nrrd`. That's 22 files, **134.2 MB** (3.2–25 MB per brain). Full list: `config/allen_subset_files_proposed.csv`.
+- Files per brain: `plaque/projection_density_25.nrrd` and `plaque/data_mask_25.nrrd`. That's 22 files, **134.2 MB** (3.2–25 MB per brain). Full list: `config/allen_subset_files.csv`.
 - Optional extra: 10 µm plaque density for approximate object counts. 11 files, **613.7 MB**.
 - The age comparison uses a single age (~12 months) only. Other ages could be added later, a few MB per brain.
 
