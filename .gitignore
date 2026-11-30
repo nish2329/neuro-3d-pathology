@@ -1,0 +1,13 @@
+# Raw and derived data are downloaded by scripts, never committed
+data/
+*.nrrd
+*.tif
+*.tiff
+*.zip
+*.jp2
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
