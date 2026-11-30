@@ -65,8 +65,10 @@ def agreement(mine: np.ndarray, allen_mask: np.ndarray, interior: np.ndarray,
               thresholds: list[float], min_area_px: int) -> dict:
     """Object- and pixel-level agreement with Allen's detections inside ``interior``.
 
-    Objects are restricted to those whose centroid lies in ``interior``; Allen's
-    mask gets the same minimum-area filter so both sides are treated alike.
+    Objects are kept only if at least half of their pixels lie in ``interior``
+    (a centroid rule would keep Allen's ring-shaped tissue-outline detection,
+    whose centroid is mid-brain). Allen's mask gets the same minimum-area filter
+    so both sides are treated alike.
     """
     ref = label(allen_mask > 0, connectivity=2)
     sizes = np.bincount(ref.ravel())
@@ -79,9 +81,10 @@ def agreement(mine: np.ndarray, allen_mask: np.ndarray, interior: np.ndarray,
         n = int(lab.max())
         if n == 0:
             return lab
-        cen = np.array(ndi.center_of_mass(lab > 0, lab, np.arange(1, n + 1)))
-        ok = np.zeros(n + 1, bool)
-        ok[1:] = interior[np.round(cen[:, 0]).astype(int), np.round(cen[:, 1]).astype(int)]
+        tot = np.bincount(lab.ravel(), minlength=n + 1)
+        inside = np.bincount(lab[interior], minlength=n + 1)
+        ok = inside >= 0.5 * tot
+        ok[0] = False
         out = lab.copy()
         out[~ok[lab]] = 0
         return label(out > 0, connectivity=2)
