@@ -1,0 +1,122 @@
+{
+  "part1": {
+    "agreement": {
+      "APP/PS1": {
+        "f1_iou0.1": 0.761,
+        "f1_iou0.5": 0.308,
+        "n_allen": 1712,
+        "n_own": 1363,
+        "pixel_dice": 0.642,
+        "precision_iou0.1": 0.858,
+        "recall_iou0.1": 0.683
+      },
+      "Tg2576": {
+        "f1_iou0.1": 0.607,
+        "f1_iou0.5": 0.357,
+        "n_allen": 59,
+        "n_own": 53,
+        "pixel_dice": 0.59,
+        "precision_iou0.1": 0.642,
+        "recall_iou0.1": 0.576
+      },
+      "hAPP-J20": {
+        "f1_iou0.1": 0.694,
+        "f1_iou0.5": 0.501,
+        "n_allen": 234,
+        "n_own": 357,
+        "pixel_dice": 0.728,
+        "precision_iou0.1": 0.574,
+        "recall_iou0.1": 0.876
+      }
+    },
+    "brain_wide": {
+      "APP/PS1": {
+        "approx_objects_mean": 37225,
+        "approx_objects_t0.25_mean": 58007,
+        "approx_objects_t0.75_mean": 18165,
+        "max_pct": 0.543,
+        "mean_pct": 0.488,
+        "min_pct": 0.455,
+        "n": 3
+      },
+      "APP/PS1/rTg4510": {
+        "approx_objects_mean": 14794,
+        "approx_objects_t0.25_mean": 22494,
+        "approx_objects_t0.75_mean": 8188,
+        "max_pct": 0.318,
+        "mean_pct": 0.305,
+        "min_pct": 0.292,
+        "n": 2
+      },
+      "Tg2576": {
+        "approx_objects_mean": 703,
+        "approx_objects_t0.25_mean": 1648,
+        "approx_objects_t0.75_mean": 341,
+        "max_pct": 0.019,
+        "mean_pct": 0.014,
+        "min_pct": 0.01,
+        "n": 3
+      },
+      "hAPP-J20": {
+        "approx_objects_mean": 1485,
+        "approx_objects_t0.25_mean": 3380,
+        "approx_objects_t0.75_mean": 581,
+        "max_pct": 0.029,
+        "mean_pct": 0.022,
+        "min_pct": 0.016,
+        "n": 3
+      }
+    },
+    "qc_flagged_brains": [
+      {
+        "fraction_of_signal_outside_brain_pct": 10.27482316948375,
+        "image_series_id": 614434909,
+        "line": "Tg2576",
+        "qc_large_component_voxel_pct": 13.81404368238416
+      },
+      {
+        "fraction_of_signal_outside_brain_pct": 1.1701365890779365,
+        "image_series_id": 864038682,
+        "line": "APP/PS1/rTg4510",
+        "qc_large_component_voxel_pct": 4.103334094351854
+      }
+    ],
+    "ratio_vs_app_ps1": {
+      "APP/PS1": 1.0,
+      "APP/PS1/rTg4510": 1.6,
+      "Tg2576": 34.9,
+      "hAPP-J20": 22.2
+    },
+    "top_regions": {
+      "APP/PS1": [
+        "EPv",
+        "AUDpo",
+        "TR",
+        "DG",
+        "BLA"
+      ],
+      "APP/PS1/rTg4510": [
+        "AUDp",
+        "AUDpo",
+        "AUDd",
+        "AUDv",
+        "AIp"
+      ],
+      "Tg2576": [
+        "TRS",
+        "EPv",
+        "PIR",
+        "PAA",
+        "VISl"
+      ],
+      "hAPP-J20": [
+        "CA2",
+        "DG",
+        "RSPv",
+        "CA1",
+        "AD"
+      ]
+    }
+  },
+  "part2": {}
+}

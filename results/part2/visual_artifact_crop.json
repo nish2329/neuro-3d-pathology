@@ -1,0 +1,6 @@
+{
+  "artifact_voxel_fraction": 0.009520484228594512,
+  "gt_objects_after_crop": 544,
+  "gt_objects_full": 550,
+  "rule": "objects >50% inside bright-haze mask removed from GT and predictions"
+}
