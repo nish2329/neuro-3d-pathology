@@ -66,7 +66,7 @@ def render_line(ranked: pd.DataFrame, line: str, path: Path, camera: str = "thre
 
 
 def rotation_frames(ranked: pd.DataFrame, line: str, n_frames: int, size: int,
-                    zoom: float = 1.5):
+                    zoom: float = 1.2):
     """Yield RGB frames (size x size) of a full 360-degree azimuth rotation."""
     scene = _scene(region_colors(ranked, line))
     scene.render(interactive=False, camera="three_quarters", zoom=zoom)
