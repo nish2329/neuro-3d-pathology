@@ -12,3 +12,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 logs/
+
+# demo outputs (not reported results)
+results/demo/
