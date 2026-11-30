@@ -2,7 +2,7 @@
 
 Usage:
     python scripts/run_part2.py                 # full leave-one-volume-out run
-    python scripts/run_part2.py --quick         # tiny demo (1 fold, 2 epochs) -> results/demo
+    python scripts/run_part2.py --quick         # tiny demo (1 fold, 2 epochs) -> results/demo/part2
     python scripts/run_part2.py --folds c1 c2   # subset of folds
 """
 

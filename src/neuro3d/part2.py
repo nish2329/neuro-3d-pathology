@@ -77,10 +77,13 @@ def run(cfg: dict, quick: bool = False, folds: list[str] | None = None) -> pd.Da
 
     set_seed(cfg["seed"])
     thr = cfg["evaluation"]["iou_thresholds"]
-    tag = "demo" if quick else "part2"
+    tag = "demo/part2" if quick else "part2"
     out = repo_path(cfg["paths"]["results"], tag)
     pred_dir = repo_path(cfg["paths"]["data"], "derived", tag, "predictions")
     model_dir = repo_path(cfg["paths"]["data"], "derived", tag, "models")
+    if quick:  # the demo never reuses or mixes with full-run outputs
+        import shutil
+        shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True, exist_ok=True)
 
     vols = zenodo.load_all(cfg)
