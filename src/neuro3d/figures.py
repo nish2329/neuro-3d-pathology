@@ -67,7 +67,9 @@ def major_division_dotplot(tidy: pd.DataFrame, ax=None):
     ax.legend(loc="lower right", fontsize=8, handletextpad=0.2)
     ax.set_title("Plaque burden by major brain division (dots = brains, bar = mean)",
                  loc="left")
-    ax.text(floor, -1.1, f"values < {floor}% drawn at {floor}%", fontsize=7, color=TEXT2)
+    ax.annotate(f"Values < {floor}% drawn at {floor}%. Interior = >50 um from brain surface "
+                "and ventricles.", xy=(0, -0.16), xycoords="axes fraction", fontsize=7,
+                color=TEXT2)
     return ax
 
 
